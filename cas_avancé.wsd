@@ -1,0 +1,38 @@
+@startuml diagram
+scale 2
+
+class Personne {
+    - Nom:String
+    - Prenom:String
+    - mail : String 
+}
+
+class Stagiaire {}
+class Enseignant {
+    -Appelation
+    -est_permanent : bool
+}
+class Permanent(Enseignant){
+    - Appelation : String
+    - modules : Module
+    - seances : Seance
+}
+class Vacataire_exterieurs(Enseignant){
+    - Date de validité : Date
+}
+class Module{
+    - Titre : String
+    - Permanent_1 : Permanent
+    - Permanent_2 : Permanent
+}
+class Seance{
+    - encadrement : 
+}
+Personne<--Enseignant
+Personne<--Stagiaire
+Seance<--Enseignant : encadre
+Stagiaire-->Module : s'isncrit
+Module -->Seance : est composé
+
+
+@enduml

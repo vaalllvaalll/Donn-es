@@ -1,0 +1,12 @@
+donnée=13.5
+information = 13.5euros pour ce paquet de nouille
+connaissance=capacité à savoir si 13.5euros c'est cher pour un paquet de nouille
+
+SGF : Système de Gestion de Fichiers
+SGBD : Systèmes de Gestion de Bases de Données
+
+Le modèle relationnel représente les données sous forme de tables (relations) avec des lignes et des colonnes
+Les concepts clés incluent les domaines, les relations et les schémas de relation
+L’intégrité des données couvre l’intégrité d’entité, de domaine, référentielle et définie par l’utilisateur
+Les contraintes d’intégrité aident à maintenir la cohérence et la qualité des données
+Le modèle relationnel vise à résoudre des problèmes spécifiques de structuration des données mais présente des limitations pour certains types de données
